@@ -1,0 +1,127 @@
+.page {
+  padding: 50px 20px;
+}
+
+.container {
+  max-width: 1500px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card,
+.summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.card h2,
+.summary h2 {
+  margin-bottom: 20px;
+}
+
+/* TEXT INPUTS ONLY */
+.card input:not([type="radio"]),
+.card textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: inherit;
+}
+
+.card textarea {
+  min-height: 100px;
+}
+
+/* RADIO GROUPS */
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  cursor: pointer;
+
+  color: var(--text);
+
+  font-weight: 500;
+}
+
+.radioOption input[type="radio"] {
+  width: 18px !important;
+  height: 18px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  flex-shrink: 0;
+
+  accent-color: var(--accent);
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.total {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.placeOrder {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 14px;
+  background: var(--accent);
+  color: black;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.placeOrder:hover {
+  opacity: 0.9;
+}
+
+.paymentInfo {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.paymentInfo h3 {
+  margin-bottom: 10px;
+}
+
+.paymentInfo p {
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

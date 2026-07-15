@@ -1,0 +1,196 @@
+.hero {
+  padding: 56px 18px 32px;
+}
+
+.inner {
+  max-width: 1580px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.content {
+  max-width: 720px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(49,197,244,0.1);
+  border: 1px solid rgba(49,197,244,0.18);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(2.7rem, 6vw, 6.2rem);
+  line-height: 0.94;
+  letter-spacing: -0.07em;
+  font-weight: 800;
+  color: white;
+}
+
+.description {
+  margin-top: 22px;
+  max-width: 620px;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 14px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.primaryBtn {
+  background: var(--accent);
+  color: black;
+  box-shadow: var(--shadow);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+}
+
+.secondaryBtn {
+  background: rgba(255,255,255,0.04);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.09);
+}
+
+.secondaryBtn:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.stats {
+  margin-top: 34px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  min-width: 150px;
+  padding: 18px 20px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.statValue {
+  display: block;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: white;
+}
+
+.statLabel {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.visual {
+  position: relative;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glow {
+  position: absolute;
+  width: 460px;
+  height: 460px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(49,197,244,0.18), rgba(49,197,244,0));
+  filter: blur(18px);
+}
+
+.panel {
+  position: relative;
+  width: min(520px, 100%);
+  padding: 30px;
+  border-radius: 34px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(16px);
+}
+
+.logo {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(49,197,244,0.12);
+  border: 1px solid rgba(49,197,244,0.18);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1024px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .visual {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 42px;
+  }
+
+  .title {
+    font-size: clamp(2.5rem, 14vw, 4.6rem);
+  }
+
+  .stats {
+    gap: 12px;
+  }
+
+  .stat {
+    min-width: 0;
+    flex: 1 1 140px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}

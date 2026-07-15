@@ -1,0 +1,193 @@
+.card {
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+
+  border-color: var(--accent);
+}
+
+.imageWrap {
+  position: relative;
+
+  background: #ffffff;
+
+  padding: 14px;
+}
+
+.image {
+  width: 100%;
+
+  height: 250px;
+
+  object-fit: contain;
+
+  border-radius: 18px;
+
+  background: #ffffff;
+}
+
+.inStock,
+.outStock {
+  position: absolute;
+
+  top: 16px;
+
+  left: 16px;
+
+  padding: 8px 14px;
+
+  border-radius: 999px;
+
+  font-size: 0.78rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.04em;
+}
+
+.inStock {
+  background: rgba(34, 197, 94, 0.12);
+
+  color: #16a34a;
+
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.outStock {
+  background: rgba(239, 68, 68, 0.12);
+
+  color: #dc2626;
+
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.content {
+  padding: 24px;
+}
+
+.category {
+  margin: 0 0 10px;
+
+  font-size: 0.78rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.16em;
+
+  color: var(--accent);
+
+  font-weight: 700;
+}
+
+.title {
+  margin: 0;
+
+  font-size: 1.12rem;
+
+  line-height: 1.45;
+
+  font-weight: 800;
+
+  color: var(--text);
+}
+
+.description {
+  margin-top: 10px;
+
+  color: var(--muted);
+
+  line-height: 1.8;
+
+  font-size: 0.95rem;
+}
+
+.bottom {
+  margin-top: 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+.price {
+  font-size: 1.45rem;
+
+  font-weight: 800;
+
+  color: var(--text);
+}
+
+.button {
+  padding: 11px 16px;
+
+  border-radius: 14px;
+
+  background: var(--surface-2);
+
+  color: var(--text);
+
+  font-weight: 700;
+
+  border: 1px solid var(--border);
+
+  transition: 0.25s ease;
+}
+
+.button:hover {
+  background: var(--accent);
+
+  color: white;
+
+  border-color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .image {
+    height: 220px;
+  }
+
+  .price {
+    font-size: 1.2rem;
+  }
+
+  .content {
+    padding: 20px;
+  }
+}
+
+.actions {
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 20px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+.actions a {
+  flex: 1;
+
+  text-align: center;
+}
